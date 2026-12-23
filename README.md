@@ -1,55 +1,88 @@
-# 👋 Olá, eu sou o David Fellipe!
+# David Fellipe Alves dos Reis
 
-**🔐 Analista em transição para IAM (Identity & Access Management) | Pós-graduando em Segurança da Informação**
+**Analista de SOC (N1 / Jr) | Blue Team | SIEM (Wazuh) | Monitoramento & Resposta a Incidentes | Active Directory & Microsoft 365 | Redes & Automação (Python / n8n)**
 
-Profissional de TI com sólida base em infraestrutura corporativa, redes e administração de identidades (**Active Directory** e **Microsoft Entra ID**) em ambientes críticos (órgãos públicos e empresas privadas). Atualmente focado em **gestão do ciclo de vida de identidades (JML)**, automação de acessos, autenticação moderna e governança de permissões.
-
-🎯 **Objetivo atual:** Atuar como **Analista de IAM Jr**, aplicando minha experiência operacional em AD/Entra ID e minhas automações com **Keycloak, n8n e Docker** para fortalecer a segurança e a governança de acessos.
-
----
-
-### 🚀 Tecnologias e Habilidades
-
-* **IAM & Governança de Identidades:** Active Directory (AD), Microsoft Entra ID (Azure AD), Keycloak, ciclo de vida JML (*Joiner, Mover, Leaver*), RBAC, políticas de domínio e gerenciamento de permissões.
-* **Protocolos & Automação:** OAuth 2.0, OIDC, Client Credentials, automação de fluxos com **n8n**, Docker e scripts em **Python**.
-* **Sistemas Operacionais & Infra:** Windows, Windows Server, Linux, backup e documentação técnica.
-* **Redes & Conectividade:** TCP/IP, DNS, DHCP, monitoramento de links e troubleshooting.
-* **Segurança da Informação:** Fundamentos de cibersegurança, segurança defensiva e boas práticas corporativas.
+📍 São Bernardo do Campo / São Paulo, Brasil  
+📱 (11) 97635-6356  
+📧 dreis14@yahoo.com.br  
+🔗 [LinkedIn](https://www.linkedin.com/in/david-fellipe-reis)
 
 ---
 
-### 💼 Experiência Profissional
+## 🎯 Resumo Profissional
 
-* **Analista de Infraestrutura | Redes** na *FJ REDEmpresa* *(11/2025 – Atuando)*
-  * Gestão de acessos via Active Directory, suporte técnico N1, monitoramento de redes/links críticos e diagnóstico de falhas de conectividade.
-* **Analista de Suporte Técnico** na *Tecnocomp Tecnologia e Serviços* *(10/2024 – 11/2025)*
-  * Gerenciamento de identidades e acessos (Active Directory e Microsoft Entra ID), administração de ambientes Windows, backup e migração de dados.
-* **Técnico de Suporte** na *Prodam* *(02/2023 – 09/2024)*
-  * Suporte N1/N2 para a infraestrutura da Prefeitura de São Paulo, tratativa de incidentes em hardware/software, redes e validação de links.
+Profissional de Tecnologia com sólida experiência em infraestrutura de TI, suporte corporativo e administração de ambientes Windows Server, Active Directory, Azure Active Directory (Entra ID) e redes, direcionando minha carreira para atuar como **Analista de SOC (N1 / Jr) e Blue Team**.
 
----
+Ao longo da minha trajetória, desenvolvi base prática em monitoramento contínuo de redes, análise e resolução de incidentes, configuração de serviços críticos (TCP/IP, DNS e DHCP), gerenciamento de acessos e suporte à continuidade operacional — competências diretamente aplicáveis à **triagem de alertas, análise de logs e resposta a incidentes**.
 
-### 📚 Formação e Certificações
-
-* **Pós-Graduação em Segurança da Informação** – SENAC
-* **Bacharelado em Sistemas de Informação** – UNINOVE
-* **Formação em Identity and Access Management (IAM)** – CoffeeBean Technology
-* **Foundations of Cybersecurity** – Google
-* **Introdução aos Ataques Cibernéticos** – New York University
-* **Linux** – Curso em Vídeo
+Também produzo conteúdo técnico no canal **MyTens Web Security**, compartilhando conhecimentos sobre segurança em aplicações web, análise de vulnerabilidades, ethical hacking e boas práticas de cibersegurança.
 
 ---
 
-### 🛠️ Projetos em Destaque
+## 🛠️ Principais Competências
 
-* **Laboratório JML (IAM Automation):** Orquestração de ciclo de vida de identidades (*Joiner, Mover, Leaver*) utilizando **Keycloak**, **n8n** e **Docker**, com autenticação via conta de serviço (*Client Credentials*) e controle de acesso baseado em funções (RBAC).
-* **MyTNs Web Security:** Projeto de conteúdo educacional voltado para cibersegurança e boas práticas de proteção digital.
-* **Projetos de Infraestrutura e Redes:** Laboratórios práticos de simulação de ambientes corporativos, redes e suporte.
+* **SOC & Blue Team:** Wazuh (SIEM), análise e correlação de logs, triagem de alertas, resposta a incidentes, proteção de endpoints e YARA.
+* **Infraestrutura & Identidades:** Active Directory, Microsoft Entra ID (Azure AD), Microsoft 365 (MFA, grupos e permissões), Windows Server, Linux e rotinas de backup/restauração.
+* **Redes & Conectividade:** TCP/IP, DNS, DHCP, VPN, diagnóstico de links e monitoramento preventivo.
+* **Automação & Prática:** Python (`scapy`, `customtkinter`, `reportlab`), Docker, n8n, Keycloak (IAM / ciclo de vida JML), TryHackMe, Nmap e Kali Linux.
 
 ---
 
-### 📫 Onde me encontrar
+## 💼 Experiência Profissional
 
-* [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](SEU_LINK_DO_LINKEDIN_AQUI)
-* ✉️ **Email:** dreis14@yahoo.com.br
-* 📍 **Localidade:** São Bernardo do Campo / São Paulo – SP
+### **FJ REDEmpresa** — Analista de Infraestrutura | Redes  
+*Novembro de 2025 – Atual | São Paulo, Brasil*
+* Prestação de suporte técnico N1 em infraestrutura de TI corporativa, garantindo a estabilidade e continuidade dos serviços de rede e ambientes tecnológicos.
+* Monitoramento contínuo da infraestrutura de redes, acompanhando equipamentos, links de comunicação e serviços críticos para identificação preventiva de incidentes.
+* Diagnóstico e resolução de falhas de conectividade, lentidão, indisponibilidade de serviços e comunicação entre sistemas.
+* Registro detalhado de incidentes, documentação técnica e escalonamento estruturado para equipes N2 e N3.
+* Administração básica de serviços de rede (TCP/IP, DNS e DHCP) e suporte ao gerenciamento de usuários, permissões, autenticação e políticas de domínio no Active Directory.
+
+**Principais Resultados:**
+* Contribuição direta para a estabilidade e disponibilidade da infraestrutura de rede por meio de monitoramento contínuo e resolução ágil de incidentes.
+* Melhoria na qualidade do atendimento ao usuário com documentação adequada e tratamento eficiente de chamados.
+
+### **Tecnocomp Tecnologia e Serviços** — Analista de Suporte Técnico  
+*Outubro de 2024 – Novembro de 2025 | São Bernardo do Campo, SP*
+* Suporte técnico corporativo a usuários, garantindo disponibilidade dos recursos de infraestrutura e estações de trabalho.
+* Instalação, configuração, atualização e manutenção de sistemas operacionais Windows.
+* Configuração de redes corporativas (mapeamento de unidades, impressoras compartilhadas e conectividade).
+* Administração de contas de usuários, criação de credenciais e gestão de acessos no Active Directory e Microsoft Azure Active Directory, conforme políticas de segurança da informação.
+* Inclusão de computadores em domínio, validação de autenticação e execução de rotinas de backup, restauração e migração de dados.
+
+### **Prodam** — Técnico de Suporte  
+*Fevereiro de 2023 – Setembro de 2024 | São Paulo, Brasil*
+* Suporte técnico N1/N2 para a infraestrutura de TI de unidades da Prefeitura de São Paulo.
+* Monitoramento contínuo de links de comunicação, equipamentos e serviços de rede, atuando de forma preventiva para minimizar impactos operacionais.
+* Análise, registro, tratativa inicial e escalonamento de incidentes de TI para equipes especializadas.
+* Atendimento a chamados de hardware, software, conectividade e redes, além de testes e validação de links.
+
+---
+
+## 🧪 Projetos & Laboratórios em Destaque
+
+* **Laboratório de Monitoramento com Wazuh (SIEM):** Implantação e configuração em ambiente virtualizado para coleta e análise de logs, monitoramento de segurança e troubleshooting do indexador.
+* **Ferramenta de Monitoramento de Rede e Segurança (Python):** Aplicação desktop (`scapy`, `customtkinter`, `reportlab`) empacotada para Windows, voltada à inspeção de pacotes, varredura de portas e geração de relatórios.
+* **Laboratório de IAM & Automação JML:** Orquestração de ciclo de vida de identidades (*Joiner / Mover / Leaver*) em Docker Compose integrando Keycloak e n8n.
+* **Canal YouTube — MyTens Web Security:** Produção de conteúdo educativo sobre segurança em aplicações web, análise de vulnerabilidades e demonstrações práticas com Kali Linux, Nmap e Burp Suite.
+
+---
+
+## 🎓 Formação Acadêmica
+
+* **Pós-Graduação em Sistemas de Informação** — Senac São Paulo *(julho de 2026 – dezembro de 2027)*
+* **Bacharelado em Sistemas de Informação** — UNINOVE *(2021 – dezembro de 2025)*
+
+---
+
+## 📜 Certificações & Idiomas
+
+**Certificações**
+* IAM Fundamentals
+* Pentest e Hacking em Sites e Aplicações Web
+* Lógica de Programação e Algoritmos com Python
+* Linux
+
+**Idiomas**
+* Português — Nativo
+* Inglês — Intermediário / Técnico (*Limited Working*)
